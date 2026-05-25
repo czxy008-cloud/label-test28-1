@@ -1,0 +1,91 @@
+.web-clipper-selection-box {
+  position: fixed;
+  border: 2px dashed #4285F4;
+  background: rgba(66, 133, 244, 0.1);
+  z-index: 2147483647;
+  pointer-events: none;
+  box-sizing: border-box;
+}
+
+.web-clipper-hover {
+  outline: 2px solid #4285F4 !important;
+  outline-offset: 2px !important;
+  background: rgba(66, 133, 244, 0.1) !important;
+  cursor: crosshair !important;
+}
+
+.web-clipper-selected {
+  outline: 3px solid #34A853 !important;
+  outline-offset: 2px !important;
+  background: rgba(52, 168, 83, 0.1) !important;
+}
+
+.web-clipper-toolbar {
+  position: fixed;
+  z-index: 2147483647;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  padding: 8px;
+  display: flex;
+  gap: 8px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.web-clipper-toolbar button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.web-clipper-btn-primary {
+  background: #4285F4;
+  color: white;
+}
+
+.web-clipper-btn-primary:hover {
+  background: #3367D6;
+}
+
+.web-clipper-btn-secondary {
+  background: #F1F3F4;
+  color: #5F6368;
+}
+
+.web-clipper-btn-secondary:hover {
+  background: #E8EAED;
+}
+
+.web-clipper-indicator {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 2147483647;
+  background: #4285F4;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 24px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: 0 4px 12px rgba(66, 133, 244, 0.4);
+  animation: web-clipper-fade-in 0.3s ease;
+}
+
+@keyframes web-clipper-fade-in {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+body.web-clipper-active {
+  cursor: crosshair !important;
+  user-select: none !important;
+}
+
+body.web-clipper-active * {
+  cursor: crosshair !important;
+}
